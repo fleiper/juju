@@ -1,0 +1,16 @@
+nav{
+    display:Flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    background-color: #acedff;
+}
+nav ul{
+
+}
+nav ul li{
+
+}
+a{
+    font-size: 1.7rem;
+    color:white;
+}
